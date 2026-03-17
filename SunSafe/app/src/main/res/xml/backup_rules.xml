@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude API keys from backups -->
+    <exclude domain="sharedpref" path="." />
+    <!-- Include Room database in backups -->
+    <include domain="database" path="sunsafe_database" />
+</full-backup-content>

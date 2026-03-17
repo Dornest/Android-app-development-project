@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme (no action bar — Compose handles everything) -->
+    <style name="Theme.SunSafe" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <!-- Splash screen theme — sets the background color during launch -->
+    <style name="Theme.SunSafe.SplashScreen" parent="Theme.SunSafe">
+        <item name="android:windowSplashScreenBackground">#FF9800</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_sun_notification</item>
+        <item name="postSplashScreenTheme">@style/Theme.SunSafe</item>
+    </style>
+</resources>

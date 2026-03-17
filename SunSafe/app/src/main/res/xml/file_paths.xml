@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FileProvider paths configuration.
+    Defines which directories can be shared via content:// URIs.
+    Required for sharing PDF reports without exposing file:// URIs (which are blocked on API 24+).
+-->
+<paths>
+    <!-- External files dir: getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS) -->
+    <external-files-path
+        name="reports"
+        path="Documents/SunSafe_Reports/" />
+
+    <!-- Cache dir fallback -->
+    <cache-path
+        name="cache"
+        path="." />
+</paths>
